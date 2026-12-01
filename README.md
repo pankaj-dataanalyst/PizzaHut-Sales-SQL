@@ -83,21 +83,8 @@ The project uses four main tables:
 - Order patterns vary throughout the day, helping identify peak business hours.
 - Revenue analysis helps identify high-performing pizza products and categories.
 
-# Project Structure
-```text
-Pizza-Hut-Sales-Analysis-SQL/
-│
-├── Dataset/
-│   └── pizza_sales_dataset.csv
-│
-├── SQL/
-│   └── Pizza_Hut_Sales_Analysis.sql
-│
-├── Presentation/
-│   └── Pizza_Hut_SQL_Project.pdf
-│
-└── README.md
-```
+# Project Presentation in ppt format
+https://drive.google.com/file/d/1hZh_wACjOT9X0_LID0WRVRiJsPrerJ1l/view?usp=drive_link
 
 # Conclusion
 Through this project, I gained practical experience in SQL data analysis, joining multiple tables, using aggregate functions, writing subqueries, and applying window functions.
